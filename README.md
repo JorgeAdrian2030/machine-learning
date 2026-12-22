@@ -47,3 +47,22 @@ Para instalar las dependencias necesarias, ejecutar:
 - Matplotlib
 - Google Colab
 - GitHub
+
+## Producto 2 — Estudio comparativo de modelos
+
+Se realizó un estudio comparativo utilizando el dataset Diabetes de Scikit-learn, con 442 observaciones y 10 variables predictoras.
+
+### Metodología
+- Partición de entrenamiento (75 %) y prueba (25 %).
+- Validación cruzada de 5 particiones.
+- Análisis PCA y agrupamiento K-means.
+- Comparación de ocho modelos de regresión.
+- Métrica principal: RMSE.
+
+### Resultados principales
+El modelo Ridge obtuvo el menor RMSE medio en validación cruzada (56.118 ± 3.133), por lo que se recomienda como modelo para la Unidad III.
+
+### Entregables
+- [Notebook ejecutado](notebooks/Producto2_Estudio_comparativo.ipynb)
+- [Tablas y gráficas](resultados/producto2/)
+- [Informe final](informes/Producto2_Informe.docx)
